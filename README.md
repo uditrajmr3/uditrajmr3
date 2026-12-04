@@ -61,7 +61,7 @@ I write about AI systems, builder culture, and technical milestones on [Medium](
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Uditrajmr3&theme=dark&hide_border=true&include_all_commits=true&count_private=true&show_icons=true)
+![GitHub Stats](https://stats.uditraj.online/api?username=uditrajmr3&theme=dark&hide_border=true&include_all_commits=true&count_private=true&show_icons=true)
 
 ![Streak](https://github-readme-streak-stats.herokuapp.com/?user=Uditrajmr3&theme=dark&hide_border=true)
 
